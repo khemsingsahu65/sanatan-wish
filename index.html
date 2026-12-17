@@ -117,7 +117,9 @@ var S={
 };
 function $(i){return document.getElementById(i);}
 var qs=new URLSearchParams(location.search);
-var lang=qs.get('lang')||((navigator.language||'hi').toLowerCase().indexOf('hi')===0?'hi':'en');
+var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+var inIndia=/^Asia\/(Calcutta|Kolkata)$/.test(tz);
+var lang=qs.get('lang')||(((navigator.language||'').toLowerCase().indexOf('hi')===0||inIndia||!tz)?'hi':'en');
 if(!S[lang])lang='hi';
 var name=(qs.get('name')||'').trim().slice(0,30);
 var fromLink=!!name;
