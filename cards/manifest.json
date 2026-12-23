@@ -1,13 +1,24 @@
 {
- "categories": [
-  {
-   "id": "somvar",
-   "hi": "शुभ सोमवार",
-   "en": "Shubh Somvar",
-   "items": [
-    "somvar2.jpg",
-    "somvar1.jpg"
-   ]
-  }
- ]
+  "categories": [
+    {
+      "id": "mangalvar",
+      "hi": "शुभ मंगलवार",
+      "en": "Shubh Mangalvar",
+      "items": [
+        "mangalvar3.jpg",
+        {"f": "mangalvar2.jpg", "style": "corner"},
+        {"f": "mangalvar1.jpg", "style": "corner"}
+      ]
+    },
+    {
+      "id": "somvar",
+      "hi": "शुभ सोमवार",
+      "en": "Shubh Somvar",
+      "items": [
+        {"f": "somvar3.jpg", "style": "corner"},
+        "somvar2.jpg",
+        "somvar1.jpg"
+      ]
+    }
+  ]
 }
