@@ -1,0 +1,14 @@
+name: Daily Facebook post
+on:
+  schedule:
+    - cron: "30 1 * * *"   # रोज़ सुबह 7:00 बजे (भारत)
+  workflow_dispatch:        # हाथ से चलाकर जाँचने के लिए
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 post.py
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
