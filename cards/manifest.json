@@ -1,24 +1,83 @@
 {
-  "categories": [
-    {
-      "id": "mangalvar",
-      "hi": "शुभ मंगलवार",
-      "en": "Shubh Mangalvar",
-      "items": [
-        "mangalvar3.jpg",
-        {"f": "mangalvar2.jpg", "style": "corner"},
-        {"f": "mangalvar1.jpg", "style": "corner"}
-      ]
-    },
-    {
-      "id": "somvar",
-      "hi": "शुभ सोमवार",
-      "en": "Shubh Somvar",
-      "items": [
-        {"f": "somvar3.jpg", "style": "corner"},
-        "somvar2.jpg",
-        "somvar1.jpg"
-      ]
-    }
-  ]
+ "categories": [
+  {
+   "id": "somvar",
+   "hi": "शुभ सोमवार",
+   "en": "Shubh Somvar",
+   "items": [
+    {"f": "somvar3.jpg", "style": "corner"},
+    "somvar2.jpg",
+    "somvar1.jpg",
+    {"f": "somvar4.jpg", "style": "corner"},
+    "somvar5.jpg"
+   ]
+  },
+  {
+   "id": "mangalvar",
+   "hi": "शुभ मंगलवार",
+   "en": "Shubh Mangalvar",
+   "items": [
+    "mangalvar3.jpg",
+    {"f": "mangalvar2.jpg", "style": "corner"},
+    {"f": "mangalvar1.jpg", "style": "corner"},
+    "mangalvar4.jpg",
+    {"f": "mangalvar5.jpg", "style": "corner"},
+    "mangalvar6.jpg",
+    {"f": "mangalvar7.jpg", "style": "corner"},
+    {"f": "mangalvar8.jpg", "style": "corner"}
+   ]
+  },
+  {
+   "id": "budhvar",
+   "hi": "शुभ बुधवार",
+   "en": "Shubh Budhvar",
+   "items": [
+    {"f": "budhvar1.jpg", "style": "corner"}
+   ]
+  },
+  {
+   "id": "guruvar",
+   "hi": "शुभ गुरुवार",
+   "en": "Shubh Guruvar",
+   "items": [
+    {"f": "guruvar1.jpg", "style": "corner"},
+    {"f": "guruvar2.jpg", "style": "corner"}
+   ]
+  },
+  {
+   "id": "shukravar",
+   "hi": "शुभ शुक्रवार",
+   "en": "Shubh Shukravar",
+   "items": [
+    {"f": "shukravar1.jpg", "style": "corner"},
+    {"f": "shukravar2.jpg", "style": "corner"}
+   ]
+  },
+  {
+   "id": "shanivar",
+   "hi": "शुभ शनिवार",
+   "en": "Shubh Shanivar",
+   "items": [
+    {"f": "shanivar1.jpg", "style": "corner"},
+    {"f": "shanivar2.jpg", "style": "corner"},
+    {"f": "shanivar3.jpg", "style": "corner"}
+   ]
+  },
+  {
+   "id": "ravivar",
+   "hi": "शुभ रविवार",
+   "en": "Shubh Ravivar",
+   "items": [
+    "ravivar1.jpg"
+   ]
+  },
+  {
+   "id": "suvichar",
+   "hi": "सुविचार",
+   "en": "Suvichar",
+   "items": [
+    "suvichar1.jpg"
+   ]
+  }
+ ]
 }
