@@ -1,83 +1,16 @@
-{
- "categories": [
-  {
-   "id": "somvar",
-   "hi": "शुभ सोमवार",
-   "en": "Shubh Somvar",
-   "items": [
-    {"f": "somvar3.jpg", "style": "corner"},
-    "somvar2.jpg",
-    "somvar1.jpg",
-    {"f": "somvar4.jpg", "style": "corner"},
-    "somvar5.jpg"
-   ]
-  },
-  {
-   "id": "mangalvar",
-   "hi": "शुभ मंगलवार",
-   "en": "Shubh Mangalvar",
-   "items": [
-    "mangalvar3.jpg",
-    {"f": "mangalvar2.jpg", "style": "corner"},
-    {"f": "mangalvar1.jpg", "style": "corner"},
-    "mangalvar4.jpg",
-    {"f": "mangalvar5.jpg", "style": "corner"},
-    "mangalvar6.jpg",
-    {"f": "mangalvar7.jpg", "style": "corner"},
-    {"f": "mangalvar8.jpg", "style": "corner"}
-   ]
-  },
-  {
-   "id": "budhvar",
-   "hi": "शुभ बुधवार",
-   "en": "Shubh Budhvar",
-   "items": [
-    {"f": "budhvar1.jpg", "style": "corner"}
-   ]
-  },
-  {
-   "id": "guruvar",
-   "hi": "शुभ गुरुवार",
-   "en": "Shubh Guruvar",
-   "items": [
-    {"f": "guruvar1.jpg", "style": "corner"},
-    {"f": "guruvar2.jpg", "style": "corner"}
-   ]
-  },
-  {
-   "id": "shukravar",
-   "hi": "शुभ शुक्रवार",
-   "en": "Shubh Shukravar",
-   "items": [
-    {"f": "shukravar1.jpg", "style": "corner"},
-    {"f": "shukravar2.jpg", "style": "corner"}
-   ]
-  },
-  {
-   "id": "shanivar",
-   "hi": "शुभ शनिवार",
-   "en": "Shubh Shanivar",
-   "items": [
-    {"f": "shanivar1.jpg", "style": "corner"},
-    {"f": "shanivar2.jpg", "style": "corner"},
-    {"f": "shanivar3.jpg", "style": "corner"}
-   ]
-  },
-  {
-   "id": "ravivar",
-   "hi": "शुभ रविवार",
-   "en": "Shubh Ravivar",
-   "items": [
-    "ravivar1.jpg"
-   ]
-  },
-  {
-   "id": "suvichar",
-   "hi": "सुविचार",
-   "en": "Suvichar",
-   "items": [
-    "suvichar1.jpg"
-   ]
-  }
- ]
-}
+{"categories":[
+{"id":"naya_saal","hi":"नया साल 2027","en":"New Year 2027","items":[{"f":"nayasaal1.jpg","style":"corner"},{"f":"nayasaal2.jpg","style":"corner"},{"f":"nayasaal3.jpg","style":"corner"}]},
+{"id":"alvida","hi":"अलविदा 2026","en":"Goodbye 2026","items":[{"f":"alvida1.jpg","style":"corner"},{"f":"alvida2.jpg","style":"corner"}]},
+{"id":"makar_sankranti","hi":"मकर संक्रांति","en":"Makar Sankranti","items":[{"f":"makar1.jpg","style":"corner"}]},
+{"id":"ganatantra","hi":"गणतंत्र दिवस","en":"Republic Day","items":["ganatantra1.jpg","ganatantra2.jpg"]},
+{"id":"somvar","hi":"शुभ सोमवार","en":"Shubh Somvar","items":[{"f":"somvar3.jpg","style":"corner"},"somvar2.jpg","somvar1.jpg",{"f":"somvar4.jpg","style":"corner"},"somvar5.jpg","somvar6.jpg","somvar7.jpg"]},
+{"id":"mangalvar","hi":"शुभ मंगलवार","en":"Shubh Mangalvar","items":["mangalvar3.jpg",{"f":"mangalvar2.jpg","style":"corner"},{"f":"mangalvar1.jpg","style":"corner"},"mangalvar4.jpg",{"f":"mangalvar5.jpg","style":"corner"},"mangalvar6.jpg",{"f":"mangalvar7.jpg","style":"corner"},{"f":"mangalvar8.jpg","style":"corner"},"mangalvar9.jpg"]},
+{"id":"budhvar","hi":"शुभ बुधवार","en":"Shubh Budhvar","items":[{"f":"budhvar1.jpg","style":"corner"},{"f":"budhvar2.jpg","style":"corner"}]},
+{"id":"guruvar","hi":"शुभ गुरुवार","en":"Shubh Guruvar","items":[{"f":"guruvar1.jpg","style":"corner"},{"f":"guruvar2.jpg","style":"corner"},{"f":"guruvar3.jpg","style":"corner"}]},
+{"id":"shukravar","hi":"शुभ शुक्रवार","en":"Shubh Shukravar","items":[{"f":"shukravar1.jpg","style":"corner"},{"f":"shukravar2.jpg","style":"corner"},{"f":"shukravar3.jpg","style":"corner"}]},
+{"id":"shanivar","hi":"शुभ शनिवार","en":"Shubh Shanivar","items":[{"f":"shanivar1.jpg","style":"corner"},{"f":"shanivar2.jpg","style":"corner"},{"f":"shanivar3.jpg","style":"corner"},"shanivar4.jpg"]},
+{"id":"ravivar","hi":"शुभ रविवार","en":"Shubh Ravivar","items":["ravivar1.jpg",{"f":"ravivar2.jpg","style":"corner"}]},
+{"id":"shubh_subah","hi":"शुभ सुबह","en":"Good Morning","items":["shubhsubah1.jpg","shubhsubah2.jpg"]},
+{"id":"shubh_ratri","hi":"शुभ रात्रि","en":"Good Night","items":["shubhratri1.jpg","shubhratri2.jpg"]},
+{"id":"suvichar","hi":"सुविचार","en":"Suvichar","items":["suvichar1.jpg","suvichar2.jpg","suvichar3.jpg"]}
+]}
