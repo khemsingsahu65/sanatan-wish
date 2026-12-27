@@ -1,0 +1,104 @@
+{
+ "frames": [
+  {
+   "id": "lotus",
+   "hi": "कमल",
+   "en": "Lotus",
+   "f": "lotus.webp",
+   "cx": 0.4989,
+   "cy": 0.4961,
+   "r": 0.2415,
+   "rc": 0.2635
+  },
+  {
+   "id": "marigold",
+   "hi": "गेंदा",
+   "en": "Marigold",
+   "f": "marigold.webp",
+   "cx": 0.5028,
+   "cy": 0.4801,
+   "r": 0.2216,
+   "rc": 0.3083
+  },
+  {
+   "id": "jasmine",
+   "hi": "चमेली",
+   "en": "Jasmine",
+   "f": "jasmine.webp",
+   "cx": 0.5,
+   "cy": 0.4862,
+   "r": 0.2455,
+   "rc": 0.2828
+  },
+  {
+   "id": "rose",
+   "hi": "गुलाब",
+   "en": "Rose",
+   "f": "rose.webp",
+   "cx": 0.5011,
+   "cy": 0.4903,
+   "r": 0.2312,
+   "rc": 0.3067
+  },
+  {
+   "id": "sunflower",
+   "hi": "सूरजमुखी",
+   "en": "Sunflower",
+   "f": "sunflower.webp",
+   "cx": 0.5058,
+   "cy": 0.4927,
+   "r": 0.2173,
+   "rc": 0.2846
+  },
+  {
+   "id": "tuberose",
+   "hi": "रजनीगंधा",
+   "en": "Tuberose",
+   "f": "tuberose.webp",
+   "cx": 0.5074,
+   "cy": 0.4979,
+   "r": 0.2,
+   "rc": 0.2804
+  },
+  {
+   "id": "aparajita",
+   "hi": "अपराजिता",
+   "en": "Butterfly pea",
+   "f": "aparajita.webp",
+   "cx": 0.5021,
+   "cy": 0.4949,
+   "r": 0.2,
+   "rc": 0.2934
+  },
+  {
+   "id": "champa",
+   "hi": "चंपा",
+   "en": "Champa",
+   "f": "champa.webp",
+   "cx": 0.5057,
+   "cy": 0.4923,
+   "r": 0.218,
+   "rc": 0.2995
+  },
+  {
+   "id": "orchid",
+   "hi": "ऑर्किड",
+   "en": "Orchid",
+   "f": "orchid.webp",
+   "cx": 0.4999,
+   "cy": 0.4902,
+   "r": 0.2117,
+   "rc": 0.2909
+  },
+  {
+   "id": "lily",
+   "hi": "लिली",
+   "en": "Lily",
+   "f": "lily.webp",
+   "cx": 0.5047,
+   "cy": 0.4991,
+   "r": 0.2167,
+   "rc": 0.2716
+  }
+ ]
+}
