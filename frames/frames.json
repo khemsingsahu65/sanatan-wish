@@ -99,6 +99,56 @@
    "cy": 0.4991,
    "r": 0.2167,
    "rc": 0.2716
+  },
+  {
+   "id": "marigold_jasmine",
+   "hi": "गेंदा-चमेली माला",
+   "en": "Marigold & Jasmine",
+   "f": "marigold_jasmine.webp",
+   "cx": 0.4993,
+   "cy": 0.4843,
+   "r": 0.2443,
+   "rc": 0.2721
+  },
+  {
+   "id": "sunflower2",
+   "hi": "सूरजमुखी (2)",
+   "en": "Sunflower 2",
+   "f": "sunflower2.webp",
+   "cx": 0.4993,
+   "cy": 0.4881,
+   "r": 0.1961,
+   "rc": 0.2838
+  },
+  {
+   "id": "chrysanthemum",
+   "hi": "गुलदाउदी",
+   "en": "Chrysanthemum",
+   "f": "chrysanthemum.webp",
+   "cx": 0.5112,
+   "cy": 0.4871,
+   "r": 0.1958,
+   "rc": 0.2751
+  },
+  {
+   "id": "daisy",
+   "hi": "डेज़ी",
+   "en": "Daisy",
+   "f": "daisy.webp",
+   "cx": 0.5034,
+   "cy": 0.4964,
+   "r": 0.2193,
+   "rc": 0.2828
+  },
+  {
+   "id": "tulip",
+   "hi": "ट्यूलिप",
+   "en": "Tulip",
+   "f": "tulip.webp",
+   "cx": 0.5026,
+   "cy": 0.4901,
+   "r": 0.233,
+   "rc": 0.2817
   }
  ]
 }
