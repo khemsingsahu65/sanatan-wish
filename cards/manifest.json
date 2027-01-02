@@ -71,7 +71,11 @@
     },
     "somvar5.jpg",
     "somvar6.jpg",
-    "somvar7.jpg"
+    "somvar7.jpg",
+    {
+     "f": "somvar8.jpg",
+     "style": "corner"
+    }
    ]
   },
   {
@@ -102,7 +106,15 @@
      "f": "mangalvar8.jpg",
      "style": "corner"
     },
-    "mangalvar9.jpg"
+    "mangalvar9.jpg",
+    {
+     "f": "mangalvar10.jpg",
+     "style": "corner"
+    },
+    {
+     "f": "mangalvar11.jpg",
+     "style": "corner"
+    }
    ]
   },
   {
@@ -175,7 +187,15 @@
      "f": "shanivar3.jpg",
      "style": "corner"
     },
-    "shanivar4.jpg"
+    "shanivar4.jpg",
+    {
+     "f": "shanivar5.jpg",
+     "style": "corner"
+    },
+    {
+     "f": "shanivar6.jpg",
+     "style": "corner"
+    }
    ]
   },
   {
@@ -187,6 +207,14 @@
     {
      "f": "ravivar2.jpg",
      "style": "corner"
+    },
+    {
+     "f": "ravivar3.jpg",
+     "style": "corner"
+    },
+    {
+     "f": "ravivar4.jpg",
+     "style": "corner"
     }
    ]
   },
@@ -196,7 +224,8 @@
    "en": "Good Morning",
    "items": [
     "shubhsubah1.jpg",
-    "shubhsubah2.jpg"
+    "shubhsubah2.jpg",
+    "shubhsubah3.jpg"
    ]
   },
   {
@@ -216,6 +245,17 @@
     "suvichar1.jpg",
     "suvichar2.jpg",
     "suvichar3.jpg"
+   ]
+  },
+  {
+   "id": "dev_darshan",
+   "hi": "देव दर्शन",
+   "en": "Divine Darshan",
+   "items": [
+    "devdarshan1.jpg",
+    "devdarshan2.jpg",
+    "devdarshan3.jpg",
+    "devdarshan4.jpg"
    ]
   }
  ]
